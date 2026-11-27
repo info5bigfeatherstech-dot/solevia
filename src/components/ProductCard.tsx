@@ -21,7 +21,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onInquireClic
           src={product.images[0]}
           alt={product.name}
           loading="lazy"
-          className="w-full h-full object-cover transition-transform duration-200 group-hover:scale-[1.02]"
+          className="w-full h-full object-contain p-1 transition-transform duration-200 group-hover:scale-[1.02]"
         />
         {/* Item Code badge on top */}
         <span className="absolute top-2.5 left-2.5 bg-white/95 text-[#1F1F1F] text-[11px] font-mono font-medium px-2 py-0.5 border border-[#E5E1DA] rounded-[2px]">
@@ -56,7 +56,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onInquireClic
         </div>
 
         {/* B2B Specs Row */}
-        <div className="pt-3 border-t border-[#E5E1DA] flex items-center justify-between gap-2 mt-auto">
+        <div className="pt-3 border-t border-[#E5E1DA] flex flex-wrap items-center justify-between gap-2 mt-auto">
           <div>
             <span className="text-[11px] text-[#6B6B6B] block">Minimum Order</span>
             <span className="text-xs font-semibold text-[#1F1F1F]">{product.moq} pcs/color</span>
@@ -65,7 +65,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onInquireClic
           <div className="flex gap-2">
             <Link
               to={`/product/${product.slug}`}
-              className="border border-[#E5E1DA] hover:border-[#1F1F1F] text-[#1F1F1F] text-xs font-medium px-2.5 py-1.5 rounded-[2px] transition-colors"
+              className="border border-[#E5E1DA] hover:border-[#1F1F1F] text-[#1F1F1F] text-xs font-medium px-2.5 py-2 rounded-[2px] transition-colors inline-flex items-center"
             >
               Details
             </Link>
@@ -73,14 +73,14 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onInquireClic
               <button
                 type="button"
                 onClick={() => onInquireClick(product)}
-                className="bg-[#7A2E3A] hover:bg-[#63242E] text-white text-xs font-medium px-3 py-1.5 rounded-[2px] transition-colors"
+                className="bg-[#7A2E3A] hover:bg-[#63242E] text-white text-xs font-medium px-3 py-2 rounded-[2px] transition-colors inline-flex items-center"
               >
                 Inquire
               </button>
             ) : (
               <Link
                 to={`/contact?item=${encodeURIComponent(product.itemCode)}&name=${encodeURIComponent(product.name)}`}
-                className="bg-[#7A2E3A] hover:bg-[#63242E] text-white text-xs font-medium px-3 py-1.5 rounded-[2px] transition-colors"
+                className="bg-[#7A2E3A] hover:bg-[#63242E] text-white text-xs font-medium px-3 py-2 rounded-[2px] transition-colors inline-flex items-center"
               >
                 Inquire
               </Link>

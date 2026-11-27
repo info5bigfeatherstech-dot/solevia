@@ -72,7 +72,7 @@ export const CategoryDetailPage: React.FC = () => {
 
       {/* Product Grid */}
       <div className="container-b2b mt-10">
-        <div className="flex justify-between items-center mb-6 pb-3 border-b border-[#E5E1DA] text-left">
+        <div className="flex flex-col sm:flex-row sm:justify-between sm:items-center gap-2 mb-6 pb-3 border-b border-[#E5E1DA] text-left">
           <p className="text-sm font-medium text-[#1F1F1F]">
             Showing <strong className="text-[#7A2E3A]">{displayProducts.length}</strong> Export Styles in {category.name}
           </p>

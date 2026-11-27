@@ -47,33 +47,33 @@ export const HomePage: React.FC = () => {
                 Direct Manufacturer &bull; Wholesale &amp; Private Label
               </div>
 
-              <h1 className="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-[#1F1F1F] leading-[1.08] tracking-tight">
+              <h1 className="font-serif text-[clamp(1.85rem,4.5vw,3rem)] font-bold text-[#1F1F1F] leading-[1.08] tracking-tight">
                 Women's Dresses, Made for Export
               </h1>
 
-              <p className="text-base sm:text-[16px] text-[#6B6B6B] leading-relaxed max-w-2xl">
+              <p className="text-sm sm:text-base text-[#6B6B6B] leading-relaxed max-w-2xl">
                 Wholesale dress manufacturing for retailers, boutiques, and apparel importers worldwide.
                 We provide private label OEM/ODM production, reliable 25-day delivery timelines, and direct ocean or air freight.
               </p>
 
               {/* Two buttons: solid accent and outlined */}
-              <div className="pt-2 flex flex-wrap gap-4 items-center">
+              <div className="pt-2 flex flex-wrap gap-3 sm:gap-4 items-center">
                 <Link
                   to="/categories"
-                  className="bg-[#7A2E3A] hover:bg-[#63242E] text-white text-sm font-medium px-6 py-3.5 rounded-[2px] transition-colors"
+                  className="bg-[#7A2E3A] hover:bg-[#63242E] text-white text-sm font-medium px-5 sm:px-6 py-3 sm:py-3.5 rounded-[2px] transition-colors text-center"
                 >
                   View Categories
                 </Link>
 
                 <Link
                   to="/contact"
-                  className="border border-[#7A2E3A] hover:bg-[#FAF8F5] text-[#7A2E3A] text-sm font-medium px-6 py-3.5 rounded-[2px] transition-colors"
+                  className="border border-[#7A2E3A] hover:bg-[#FAF8F5] text-[#7A2E3A] text-sm font-medium px-5 sm:px-6 py-3 sm:py-3.5 rounded-[2px] transition-colors text-center"
                 >
                   Request a Quote
                 </Link>
               </div>
 
-              <div className="pt-4 border-t border-[#E5E1DA] flex flex-wrap items-center gap-6 text-xs text-[#6B6B6B]">
+              <div className="pt-4 border-t border-[#E5E1DA] flex flex-wrap items-center gap-x-6 gap-y-2 text-xs text-[#6B6B6B]">
                 <span>&bull; Minimum Order: 100 pcs/color</span>
                 <span>&bull; Lead Time: 20–30 days</span>
                 <span>&bull; Terms: FOB / CIF / EXW</span>
@@ -86,10 +86,10 @@ export const HomePage: React.FC = () => {
                 <img
                   src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=80"
                   alt="Women's dress export manufacturing and styling showcase"
-                  className="w-full aspect-[4/5] object-cover rounded-[2px]"
+                  className="w-full aspect-[4/5] object-cover object-center rounded-[2px]"
                   loading="eager"
                 />
-                <div className="mt-2 text-left px-1 py-1 flex justify-between items-center text-xs text-[#6B6B6B]">
+                <div className="mt-2 text-left px-1 py-1 flex flex-wrap justify-between items-center gap-1 sm:gap-2 text-xs text-[#6B6B6B]">
                   <span>Export Line: SS/25 Dress Collection</span>
                   <span className="font-mono text-[#1F1F1F]">ISO 9001 / BSCI Audited</span>
                 </div>
@@ -106,13 +106,13 @@ export const HomePage: React.FC = () => {
          ======================================================== */}
       <section className="bg-[#FAF8F5] border-b border-[#E5E1DA] py-8">
         <div className="container-b2b">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 text-left">
+          <div className="grid grid-cols-1 min-[400px]:grid-cols-2 md:grid-cols-4 gap-3 sm:gap-6 text-left">
             {keyFacts.map((fact, index) => (
               <div
                 key={index}
                 className="bg-white border border-[#E5E1DA] p-4 rounded-[2px]"
               >
-                <div className="font-serif text-3xl sm:text-4xl font-bold text-[#7A2E3A]">
+                <div className="font-serif text-2xl sm:text-3xl lg:text-4xl font-bold text-[#7A2E3A]">
                   {fact.value}
                 </div>
                 <div className="text-sm font-semibold text-[#1F1F1F] mt-1">
@@ -183,7 +183,7 @@ export const HomePage: React.FC = () => {
               </p>
             </div>
             <div className="mt-4 sm:mt-0">
-              <span className="text-xs text-[#6B6B6B] bg-white border border-[#E5E1DA] px-3 py-1.5 rounded-[2px]">
+              <span className="inline-block text-xs text-[#6B6B6B] bg-white border border-[#E5E1DA] px-3 py-1.5 rounded-[2px]">
                 Wholesale MOQ: 100 pcs/color
               </span>
             </div>
@@ -261,7 +261,7 @@ export const HomePage: React.FC = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-5 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
             {orderSteps.map((step) => (
               <div
                 key={step.step}
@@ -515,7 +515,7 @@ export const HomePage: React.FC = () => {
               </div>
             </div>
 
-            <div className="lg:col-span-7 bg-[#FAF8F5] border border-[#E5E1DA] p-6 sm:p-8 rounded-[3px]">
+            <div className="lg:col-span-7 bg-[#FAF8F5] border border-[#E5E1DA] p-4 sm:p-6 md:p-8 rounded-[3px]">
               <InquiryForm
                 initialProductInterest="General Dress Export Catalog / SS-25 Lines"
                 sourceContext="Homepage Bottom CTA"

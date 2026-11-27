@@ -103,7 +103,7 @@ export const Footer: React.FC = () => {
               </p>
               <p>
                 <strong className="text-[#1F1F1F] block">Wholesale Email:</strong>
-                <a href={`mailto:${companyDetails.email}`} className="text-[#7A2E3A] hover:underline">
+                <a href={`mailto:${companyDetails.email}`} className="text-[#7A2E3A] hover:underline break-all">
                   {companyDetails.email}
                 </a>
               </p>
@@ -120,11 +120,11 @@ export const Footer: React.FC = () => {
         </div>
 
         {/* Bottom copyright & export notice */}
-        <div className="pt-6 flex flex-col sm:flex-row justify-between items-center text-xs text-[#6B6B6B] gap-3">
+        <div className="pt-6 flex flex-col sm:flex-row justify-between items-center text-center sm:text-left text-xs text-[#6B6B6B] gap-3">
           <p>
             &copy; {new Date().getFullYear()} {companyDetails.legalName}. All rights reserved. B2B wholesale trade only.
           </p>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center sm:justify-end gap-x-6 gap-y-1">
             <span>Incoterms: FOB / CIF / EXW</span>
             <span>Commercial Invoicing in USD / EUR / GBP</span>
           </div>

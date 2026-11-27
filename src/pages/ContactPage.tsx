@@ -47,7 +47,7 @@ export const ContactPage: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           
           {/* Left Column: Quotation Form (7 cols) */}
-          <div className="lg:col-span-7 bg-white border border-[#E5E1DA] p-6 sm:p-8 rounded-[3px] text-left space-y-4">
+          <div className="lg:col-span-7 bg-white border border-[#E5E1DA] p-4 sm:p-6 md:p-8 rounded-[3px] text-left space-y-4">
             <div className="border-b border-[#E5E1DA] pb-3">
               <h2 className="font-serif text-2xl font-bold text-[#1F1F1F]">
                 Wholesale Inquiry Form
@@ -84,10 +84,10 @@ export const ContactPage: React.FC = () => {
                   Open to international buyers by advance appointment. Monday – Saturday 09:00 – 18:00 IST.
                 </div>
 
-                <div className="pt-2 border-t border-[#E5E1DA]">
+                <div className="pt-2 border-t border-[#E5E1DA] space-y-1">
                   <strong className="text-[#1F1F1F] block mb-0.5">Direct Sales Lines:</strong>
-                  <p>Inquiries: <a href={`mailto:${companyDetails.email}`} className="text-[#7A2E3A] hover:underline">{companyDetails.email}</a></p>
-                  <p>Operations: <a href={`mailto:${companyDetails.salesEmail}`} className="text-[#7A2E3A] hover:underline">{companyDetails.salesEmail}</a></p>
+                  <p>Inquiries: <a href={`mailto:${companyDetails.email}`} className="text-[#7A2E3A] hover:underline break-all">{companyDetails.email}</a></p>
+                  <p>Operations: <a href={`mailto:${companyDetails.salesEmail}`} className="text-[#7A2E3A] hover:underline break-all">{companyDetails.salesEmail}</a></p>
                   <p>Telephone: {companyDetails.phone}</p>
                   <p>WhatsApp / WeChat: {companyDetails.whatsapp}</p>
                 </div>
@@ -123,7 +123,7 @@ export const ContactPage: React.FC = () => {
               </p>
               <div className="space-y-1.5 pt-1">
                 {exportMarkets.map((m, idx) => (
-                  <div key={idx} className="flex justify-between border-b border-[#FAF8F5] pb-1">
+                  <div key={idx} className="flex flex-col min-[400px]:flex-row min-[400px]:justify-between gap-0.5 border-b border-[#FAF8F5] pb-1.5">
                     <span className="text-[#1F1F1F] font-medium">{m.region.split('(')[0]}:</span>
                     <span>{m.transitTimeEstimate.split('|')[0]}</span>
                   </div>

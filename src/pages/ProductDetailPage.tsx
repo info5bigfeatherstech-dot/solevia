@@ -47,7 +47,7 @@ export const ProductDetailPage: React.FC = () => {
                 <img
                   src={product.images[selectedImage] || product.images[0]}
                   alt={`${product.name} - View ${selectedImage + 1}`}
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-contain p-1.5"
                 />
                 <span className="absolute top-3 left-3 bg-white/95 text-[#1F1F1F] text-xs font-mono font-medium px-2.5 py-1 border border-[#E5E1DA] rounded-[2px]">
                   Item Code: {product.itemCode}
@@ -60,20 +60,20 @@ export const ProductDetailPage: React.FC = () => {
 
             {/* Gallery Thumbnails */}
             {product.images.length > 1 && (
-              <div className="flex gap-3">
+              <div className="flex flex-wrap gap-2.5 sm:gap-3">
                 {product.images.map((img, idx) => (
                   <button
                     key={idx}
                     type="button"
                     onClick={() => setSelectedImage(idx)}
-                    className={`w-20 aspect-[3/4] rounded-[2px] overflow-hidden border-2 transition-colors ${
+                    className={`w-16 sm:w-20 aspect-[3/4] bg-[#FAF8F5] rounded-[2px] overflow-hidden border-2 transition-colors ${
                       selectedImage === idx ? 'border-[#7A2E3A]' : 'border-[#E5E1DA] opacity-70 hover:opacity-100'
                     }`}
                   >
                     <img
                       src={img}
                       alt={`Thumbnail ${idx + 1}`}
-                      className="w-full h-full object-cover"
+                      className="w-full h-full object-contain p-0.5"
                     />
                   </button>
                 ))}
@@ -95,7 +95,7 @@ export const ProductDetailPage: React.FC = () => {
           <div className="lg:col-span-7 space-y-6 text-left">
             
             {/* Header info */}
-            <div className="bg-white border border-[#E5E1DA] p-6 sm:p-8 rounded-[3px] space-y-4">
+            <div className="bg-white border border-[#E5E1DA] p-4 sm:p-6 md:p-8 rounded-[3px] space-y-4">
               <div className="flex flex-wrap items-center justify-between gap-2">
                 <span className="text-xs uppercase tracking-widest font-semibold text-[#7A2E3A]">
                   {product.categoryName} &bull; Export Line
@@ -105,7 +105,7 @@ export const ProductDetailPage: React.FC = () => {
                 </span>
               </div>
 
-              <h1 className="font-serif text-3xl sm:text-4xl font-bold text-[#1F1F1F] leading-tight">
+              <h1 className="font-serif text-2xl sm:text-3xl md:text-4xl font-bold text-[#1F1F1F] leading-tight">
                 {product.name}
               </h1>
 
@@ -116,9 +116,9 @@ export const ProductDetailPage: React.FC = () => {
                   <span className="font-serif text-2xl font-bold text-[#7A2E3A]">
                     {product.priceDisplay}
                   </span>
-                  <span className="text-xs text-[#6B6B6B] ml-2">(FOB / CIF based on order volume)</span>
+                  <span className="text-xs text-[#6B6B6B] block sm:inline sm:ml-2">(FOB / CIF based on order volume)</span>
                 </div>
-                <div className="text-right">
+                <div className="text-left sm:text-right">
                   <span className="text-xs text-[#6B6B6B] block">Minimum Order Quantity</span>
                   <span className="text-base font-semibold text-[#1F1F1F]">{product.moq} pcs / color</span>
                 </div>
@@ -191,7 +191,7 @@ export const ProductDetailPage: React.FC = () => {
                 <h3 className="text-xs uppercase tracking-wider font-semibold text-[#1F1F1F] mb-2">
                   Manufacturing Specifications
                 </h3>
-                <div className="border border-[#E5E1DA] rounded-[2px] overflow-hidden text-xs">
+                <div className="border border-[#E5E1DA] rounded-[2px] overflow-x-auto text-xs">
                   <table className="w-full text-left">
                     <tbody>
                       {product.specifications.map((spec, sIdx) => (
@@ -199,10 +199,10 @@ export const ProductDetailPage: React.FC = () => {
                           key={sIdx}
                           className={sIdx % 2 === 0 ? 'bg-white' : 'bg-[#FAF8F5]'}
                         >
-                          <td className="py-2.5 px-3 font-medium text-[#1F1F1F] border-b border-[#E5E1DA] w-1/3">
+                          <td className="py-2.5 px-3 font-medium text-[#1F1F1F] border-b border-[#E5E1DA] w-2/5 sm:w-1/3">
                             {spec.label}
                           </td>
-                          <td className="py-2.5 px-3 text-[#6B6B6B] border-b border-[#E5E1DA]">
+                          <td className="py-2.5 px-3 text-[#6B6B6B] border-b border-[#E5E1DA] break-words">
                             {spec.value}
                           </td>
                         </tr>
@@ -218,7 +218,7 @@ export const ProductDetailPage: React.FC = () => {
                 PREFILLED INQUIRY FORM SECTION
                 - Inquiry form prefilled with product name and item code
                ======================================================== */}
-            <div id="inquiry-form-section" className="bg-white border border-[#E5E1DA] p-6 sm:p-8 rounded-[3px] space-y-4">
+            <div id="inquiry-form-section" className="bg-white border border-[#E5E1DA] p-4 sm:p-6 md:p-8 rounded-[3px] space-y-4">
               <div className="border-b border-[#E5E1DA] pb-3">
                 <span className="text-xs uppercase tracking-widest font-semibold text-[#7A2E3A]">
                   Direct Factory Pricing

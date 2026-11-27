@@ -49,7 +49,7 @@ export const AboutPage: React.FC = () => {
                 Unlike domestic jobber units, our facility is engineered specifically for export compliance. We maintain in-house fabric testing labs, digitized pattern grading stations, computerized laser fabric cutting tables, and needle-detection conveyor systems.
               </p>
 
-              <div className="pt-3 border-t border-[#E5E1DA] grid grid-cols-2 gap-4 text-xs">
+              <div className="pt-3 border-t border-[#E5E1DA] grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs">
                 <div>
                   <strong className="text-[#1F1F1F] block">Registered Entity:</strong>
                   {companyDetails.legalName}
@@ -85,10 +85,10 @@ export const AboutPage: React.FC = () => {
         </section>
 
         {/* Section 2: Key Operational Metrics */}
-        <section className="grid grid-cols-2 md:grid-cols-4 gap-6">
+        <section className="grid grid-cols-1 min-[400px]:grid-cols-2 md:grid-cols-4 gap-3 sm:gap-6">
           {keyFacts.map((fact, idx) => (
-            <div key={idx} className="bg-white border border-[#E5E1DA] p-5 rounded-[2px]">
-              <div className="font-serif text-3xl font-bold text-[#7A2E3A]">
+            <div key={idx} className="bg-white border border-[#E5E1DA] p-4 sm:p-5 rounded-[2px]">
+              <div className="font-serif text-2xl sm:text-3xl font-bold text-[#7A2E3A]">
                 {fact.value}
               </div>
               <div className="text-sm font-semibold text-[#1F1F1F] mt-1">
@@ -159,7 +159,7 @@ export const AboutPage: React.FC = () => {
         </section>
 
         {/* Bottom CTA */}
-        <section className="bg-[#FAF8F5] border border-[#E5E1DA] p-8 rounded-[3px] flex flex-col sm:flex-row items-center justify-between gap-6">
+        <section className="bg-[#FAF8F5] border border-[#E5E1DA] p-5 sm:p-8 rounded-[3px] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-6">
           <div>
             <h3 className="font-serif text-2xl font-bold text-[#1F1F1F]">
               Ready to Discuss Your Seasonal Dress Production?

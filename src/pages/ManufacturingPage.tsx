@@ -93,7 +93,7 @@ export const ManufacturingPage: React.FC = () => {
                 className="bg-[#FAF8F5] border border-[#E5E1DA] p-6 rounded-[2px] flex flex-col justify-between"
               >
                 <div>
-                  <div className="flex items-baseline justify-between mb-2">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2 mb-2">
                     <span className="font-serif text-3xl font-bold text-[#7A2E3A]">
                       Stage {qc.stage}
                     </span>
@@ -143,7 +143,7 @@ export const ManufacturingPage: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {machineryStats.map((m, idx) => (
               <div key={idx} className="border border-[#E5E1DA] p-5 rounded-[2px] bg-[#FAF8F5]">
-                <div className="flex justify-between items-baseline mb-2">
+                <div className="flex flex-wrap justify-between items-baseline gap-2 mb-2">
                   <h3 className="text-sm font-semibold text-[#1F1F1F]">
                     {m.title}
                   </h3>
@@ -180,7 +180,7 @@ export const ManufacturingPage: React.FC = () => {
         </section>
 
         {/* Bottom CTA */}
-        <section className="bg-[#FAF8F5] border border-[#E5E1DA] p-8 rounded-[3px] flex flex-col sm:flex-row items-center justify-between gap-6">
+        <section className="bg-[#FAF8F5] border border-[#E5E1DA] p-5 sm:p-8 rounded-[3px] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-6">
           <div>
             <h3 className="font-serif text-2xl font-bold text-[#1F1F1F]">
               Require a Factory Audit or Sample Fabric Swatch Book?
